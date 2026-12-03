@@ -31,8 +31,8 @@ Infraestructura inteligente desplegada con los más altos estándares de segurid
 | **Sello Tecnológico** | XENOCRYPT |
 | **Red Blockchain** | BNB Smart Chain (BEP-20) |
 | **Contrato Principal** | `0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E` |
-| **Explorador Oficial** | [Auditar en BscScan](https://bscscan.com/address/0xE2879d1172215E728472D7827586bd2796aFA3fB) |
-| **Documentación / Whitepaper** | [Repositorio Técnico](https://github.com/figueredo56/zaard-tracker-bot) |
+| **Explorador Oficial** | [Auditar en BscScan](https://bscscan.com/address/0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E) |
+| **Documentación / Whitepaper** | [Repositorio Técnico](👉link withepaper bebo👈) |
 
 ---
 
