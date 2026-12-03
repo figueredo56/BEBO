@@ -1,4 +1,4 @@
-https://console.gopluslabs.io/token-security/56/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38
+https://console.gopluslabs.io/token-security/56/0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E
 <div align="center">
 
 # ⚡🔥 ZAARD INNOVATION | PANGA ECOSYSTEM 🔥⚡
@@ -7,7 +7,7 @@ https://console.gopluslabs.io/token-security/56/0x973ba2c1dccd0820f1e026d6b1f01c
 [![BNB Smart Chain](https://img.shields.io/badge/Network-BNB%20Smart%20Chain%20(BEP--20)-F3BA2F?style=for-the-badge&logo=binance)](https://bscscan.com/address/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
 [![Security Standard](https://img.shields.io/badge/Audited%20by-XENOCRYPT-00FF66?style=for-the-badge&logo=shield)](https://github.com/figueredo56/zaard-tracker-bot)
 [![Market Status](https://img.shields.io/badge/Trading-PancakeSwap%20/%20BSC-1FC7D4?style=for-the-badge&logo=pancakeswap)](https://pancakeswap.finance/)
-[![Verified Contract](https://img.shields.io/badge/Contract-Verified%20🛡️-success?style=for-the-badge&logo=github)](https://bscscan.com/address/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
+[![Verified Contract](https://img.shields.io/badge/Contract-Verified%20🛡️-success?style=for-the-badge&logo=github)](https://bscscan.com/address/0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E)
 
 <img src="https://photos.pinksale.finance/file/pinksale-logo-upload/1791248640711-469bcf5a76adaf386470e8b0dbbbe030.png" width="100%" alt="Banner Principal ZAARD INNOVATION">
 
@@ -17,7 +17,7 @@ https://console.gopluslabs.io/token-security/56/0x973ba2c1dccd0820f1e026d6b1f01c
 
 ## 🚀 **1. Manifiesto del Ecosistema**
 
-**PANGA** encarna la fuerza creadora y el respaldo fundamental de **ZAARD INNOVATION**, un ecosistema Web3 de alto rendimiento estructurado bajo la etiqueta de seguridad **XENOCRYPT**. Diseñado para fusionar finanzas descentralizadas (DeFi), colecciones digitales de alta exclusividad y herramientas de seguimiento on-chain en tiempo real dentro de la **BNB Smart Chain (BSC)**.
+**BEBO** encarna la fuerza creadora y el respaldo fundamental de **ZAARD INNOVATION**, un ecosistema Web3 de alto rendimiento estructurado bajo la etiqueta de seguridad **XENOCRYPT**. Diseñado para fusionar finanzas descentralizadas (DeFi), colecciones digitales de alta exclusividad y herramientas de seguimiento on-chain en tiempo real dentro de la **BNB Smart Chain (BSC)**.
 
 ---
 
@@ -30,7 +30,7 @@ Infraestructura inteligente desplegada con los más altos estándares de segurid
 | **Fundador / Lead Architect** | PANGA |
 | **Sello Tecnológico** | XENOCRYPT |
 | **Red Blockchain** | BNB Smart Chain (BEP-20) |
-| **Contrato Principal** | `0xE2879d1172215E728472D7827586bd2796aFA3fB` |
+| **Contrato Principal** | `0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E` |
 | **Explorador Oficial** | [Auditar en BscScan](https://bscscan.com/address/0xE2879d1172215E728472D7827586bd2796aFA3fB) |
 | **Documentación / Whitepaper** | [Repositorio Técnico](https://github.com/figueredo56/zaard-tracker-bot) |
 
@@ -52,7 +52,7 @@ Infraestructura inteligente desplegada con los más altos estándares de segurid
 
 La seguridad del contrato inteligente `$ZARD` ha sido verificada por proveedores líderes en análisis de código estático y dinámica de red:
 
-* 🔍 **GoPlus Labs Security:** [Reporte de Auditoría de Contrato](https://console.gopluslabs.io/token-security/56/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
+* 🔍 **GoPlus Labs Security:** [Reporte de Auditoría de Contrato](https://console.gopluslabs.io/token-security/56/0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E)
 * 🛡️ **Token Sniffer Analysis:** [Verificación de Seguridad & Riegos](https://tokensniffer.com/token/bsc/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
 * 📈 **DexView Analytics:** [Gráfico de Trading y Libro de Órdenes](https://www.dexview.com/bsc/0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
 * 🥞 **PancakeSwap DEX:** [Intercambiar $ZARD en PancakeSwap](https://pancakeswap.finance/swap?outputCurrency=0x973ba2c1dccd0820f1e026d6b1f01c55c4085d38)
