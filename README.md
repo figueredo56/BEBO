@@ -1,3 +1,17 @@
+<p align="center">
+  <a href="https://github.com/figueredo56/BEBO/blob/main/18-sin-t%C3%ADtulo_20261204174653.svg">
+    <img src="https://raw.githubusercontent.com/figueredo56/BEBO/main/18-sin-t%C3%ADtulo_20261204174653.svg" alt="BEBO Logo" width="280" />
+  </a>
+</p>
+
+# BEBO
+
+Parte del ecosistema **ZAARD INNOVATION** bajo el sello **XENOCRYPT**.
+
+* **Suministro inicial:** 1,000,000 BEBO
+* **Sitio oficial:** [https://figueredo56.github.io/DAIoficial/](https://figueredo56.github.io/DAIoficial/)
+* **Repositorio:** [figueredo56/BEBO](https://github.com/figueredo56/BEBO)
+
 https://console.gopluslabs.io/token-security/56/0x500deeAc1a34CFFaEF96cC50c0366c192B69AB6E
 <div align="center">
 
